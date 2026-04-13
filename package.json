@@ -1,0 +1,22 @@
+{
+  "name": "code-promo-emma",
+  "version": "1.0.0",
+  "description": "Recuperation automatique de codes promo Emma depuis shopilo.fr",
+  "main": "index.js",
+  "keywords": [
+    "code-promo",
+    "code-promo-emma",
+    "bon-de-reduction-emma",
+    "coupon-emma",
+    "reductions",
+    "shopilo",
+    "coupons"
+  ],
+  "author": "shopilo-fr",
+  "license": "MIT",
+  "homepage": "https://shopilo.fr/reductions/emma.fr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shopilo-fr/code-promo-emma.git"
+  }
+}
